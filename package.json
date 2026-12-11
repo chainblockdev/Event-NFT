@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "dependencies": {
-    "@auth0/auth0-spa-js": "^2.1.3",
-    "@fontsource/inter": "^5.0.18",
+    "@auth0/auth0-spa-js": "^2.4.0",
+    "@fontsource/inter": "^5.1.0",
     "@mojs/core": "^1.7.1",
     "@testing-library/jest-dom": "^5.17.0",
     "@testing-library/react": "^13.4.0",
@@ -13,10 +13,10 @@
     "ajv-keywords": "^5.1.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-router-dom": "^6.23.1",
+    "react-router-dom": "^6.28.0",
     "react-scripts": "5.0.1",
-    "styled-components": "^6.1.11",
-    "web-vitals": "^2.1.4",
+    "styled-components": "^6.1.13",
+    "web-vitals": "^4.2.4",
     "webpack-dev-server": "^5.0.4"
   },
   "scripts": {
@@ -45,5 +45,8 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11"
+  },
+  "engines": {
+    "node": ">=18"
   }
 }
