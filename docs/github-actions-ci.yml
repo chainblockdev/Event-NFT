@@ -1,0 +1,13 @@
+# Copia in .github/workflows/ci.yml per attivare (l'App Muse non ha il permesso workflows)
+name: CI
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 20, cache: npm }
+      - run: npm ci --legacy-peer-deps
+      - run: npm run build
+        env: { CI: 'true', REACT_APP_AUTH0_DOMAIN: example.auth0.com, REACT_APP_AUTH0_CLIENT_ID: test }
