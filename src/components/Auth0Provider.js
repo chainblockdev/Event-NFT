@@ -13,8 +13,8 @@ export const Auth0Provider = ({ children }) => {
   useEffect(() => {
     const initAuth0 = async () => {
       const auth0 = await createAuth0Client({
-        domain: "dev-c3j4ngfsizd3n5ey.us.auth0.com",
-        clientId: "SfrKlzWHVwMJylwORMhB1J2Hry3uWV4n",
+        domain: process.env.REACT_APP_AUTH0_DOMAIN,
+        clientId: process.env.REACT_APP_AUTH0_CLIENT_ID,
         authorizationParams: {
           redirect_uri: window.location.origin
         }
